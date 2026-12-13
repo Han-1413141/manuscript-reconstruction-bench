@@ -1,0 +1,42 @@
+{
+  "practice": {
+    "n": 261,
+    "families": 185,
+    "tasks": {
+      "plate": 111,
+      "affinity": 17,
+      "chinese": 48,
+      "restore": 42,
+      "rubbing": 23,
+      "manuscript": 4,
+      "arrangement": 6,
+      "cross": 5,
+      "numeral": 3,
+      "inspection": 2
+    },
+    "splits": {
+      "dev": 53,
+      "holdout": 114,
+      "test": 89,
+      "transfer": 5
+    },
+    "sha256": "01fddaaf7bfadfa4a8e259b68a92249d5fbd07d99dce24d8527a8888bebea370",
+    "broad_families": 174,
+    "images": 324,
+    "image_bytes": 130266298
+  },
+  "knowledge": {
+    "n": 217,
+    "families": 15,
+    "tasks": {
+      "open": 138,
+      "choice": 79
+    },
+    "splits": {
+      "test": 129,
+      "holdout": 74,
+      "dev": 14
+    },
+    "sha256": "7b999ce3e7768a3e807ae6e659ecf1ad413548aa4a1cee0ff3dc350df96eb2c8"
+  }
+}

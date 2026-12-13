@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+/images/
+/practice/images/
+*.zip
+/runs/
+/sample-*/
+/.images-*/
+*.jsonl
+!practice/questions.jsonl
+!knowledge/questions.jsonl
+*.key
+private/
+seal.json
+media.json
+.env
+
