@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260" role="img" aria-labelledby="title desc">
+<title id="title">甲骨、残简和写本的复原任务</title>
+<desc id="desc">261 项判断，324 幅题图。实测按 185 个材料组归并。另设 217 道独立知识题。</desc>
+<rect x="0" y="0" width="1080" height="260" fill="#332c28" rx="14" opacity="1"/>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="15" cy="14" r=".8" fill="#bad2cc" opacity=".14"/></pattern></defs>
+<rect x="450" y="0" width="630" height="260" fill="url(#dots)" rx="12" opacity="1"/>
+<rect x="42" y="34" width="22" height="4" fill="#f3c27c" rx="0" opacity="1"/>
+<text x="79" y="42" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="start" letter-spacing="2.1">MANUSCRIPT RECONSTRUCTION</text>
+<text x="42" y="113" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="38" font-weight="600" text-anchor="start" letter-spacing="0">261 项判断，324 幅题图</text>
+<text x="43" y="158" fill="#bad2cc" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">实测按 185 个材料组归并</text>
+<line x1="43" y1="196" x2="412" y2="196" stroke="#47696b" stroke-width="1" opacity="1"/>
+<text x="43" y="231" fill="#80d6be" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="600" text-anchor="start" letter-spacing="2.5">FIVE ARTS BENCH</text>
+<text x="410" y="231" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" text-anchor="end" letter-spacing="1.2">古籍   /   10</text>
+<rect x="518" y="32" width="86" height="196" fill="#51463a" rx="8" opacity="1"/>
+<line x1="518" y1="60" x2="604" y2="60" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<line x1="518" y1="178" x2="604" y2="178" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<text x="561" y="86" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">候</text>
+<text x="561" y="112" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">选</text>
+<text x="561" y="138" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">配</text>
+<text x="561" y="164" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">对</text>
+<text x="561" y="212" fill="#f3c27c" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="27" font-weight="600" text-anchor="middle" letter-spacing="0">160</text>
+<rect x="653" y="32" width="86" height="196" fill="#47413b" rx="8" opacity="1"/>
+<line x1="653" y1="60" x2="739" y2="60" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<line x1="653" y1="178" x2="739" y2="178" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<text x="696" y="86" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">残</text>
+<text x="696" y="112" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">文</text>
+<text x="696" y="138" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">补</text>
+<text x="696" y="164" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">写</text>
+<text x="696" y="212" fill="#f3c27c" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="27" font-weight="600" text-anchor="middle" letter-spacing="0">93</text>
+<rect x="788" y="32" width="86" height="196" fill="#51463a" rx="8" opacity="1"/>
+<line x1="788" y1="60" x2="874" y2="60" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<line x1="788" y1="178" x2="874" y2="178" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<text x="831" y="86" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">简</text>
+<text x="831" y="112" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">牍</text>
+<text x="831" y="138" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">编</text>
+<text x="831" y="164" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">联</text>
+<text x="831" y="212" fill="#f3c27c" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="27" font-weight="600" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="923" y="32" width="86" height="196" fill="#47413b" rx="8" opacity="1"/>
+<line x1="923" y1="60" x2="1009" y2="60" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<line x1="923" y1="178" x2="1009" y2="178" stroke="#968066" stroke-width="1.4" opacity="1"/>
+<text x="966" y="86" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">实</text>
+<text x="966" y="112" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">物</text>
+<text x="966" y="138" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">试</text>
+<text x="966" y="164" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="22" font-weight="500" text-anchor="middle" letter-spacing="0">接</text>
+<text x="966" y="212" fill="#f3c27c" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="27" font-weight="600" text-anchor="middle" letter-spacing="0">2</text>
+</svg>

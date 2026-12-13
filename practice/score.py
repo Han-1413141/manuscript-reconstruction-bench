@@ -149,6 +149,6 @@ def score(form,private,output):
             row["invalid_code"]=pred is not None and observed not in case.get("valid",[observed])
         details.append(row)
         buckets[case["kind"]].append(row)
-    return dict(track="practice",n=len(details),units=len({x["unit"] for x in details}),
+    return dict(track="practice",n=len(details),overall=aggregate(details),units=len({x["unit"] for x in details}),
                 families=len({x["family"] for x in details}),
                 by_task={kind:summarize(group) for kind,group in sorted(buckets.items())}),details

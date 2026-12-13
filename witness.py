@@ -1,4 +1,4 @@
-"""Text Witness Bench · public edition. No service, account or model is required."""
+"""Manuscript Reconstruction Bench · public edition. No service, account or model is required."""
 from __future__ import annotations
 
 import argparse
@@ -12,6 +12,7 @@ from urllib.request import urlopen
 from zipfile import ZipFile
 
 from benchlib import aliases, decode, parse_answers, read, safe_image, sha
+from practice.arrangement import parse as parse_arrangement
 
 ROOT=Path(__file__).resolve().parent
 PRACTICE=ROOT/"practice"
@@ -31,6 +32,28 @@ def load_questions(track):
     if len(questions)!=info["n"]:
         raise ValueError("题号有重复或题量不符")
     return questions
+
+
+def check_answer(question, answer):
+    if answer is None:
+        return
+    value = answer.strip()
+    if "candidates" in question:
+        options = [candidate["code"] for candidate in question["candidates"]]
+    elif "choices" in question:
+        options = question["choices"]
+    elif "images" in question and "不接" in question["instruction"]:
+        options = ("接", "不接")
+    elif "pieces" in question and "groups" in question:
+        codes = [piece["code"] for piece in question["pieces"]]
+        if parse_arrangement(value, codes, question["groups"]) is None:
+            raise ValueError(f"{question['id']} 编排须分为 {question['groups']} 组，每组至少两片，"
+                             "每个代号恰用一次，组内用 - 连接，组间用 | 分隔")
+        return
+    else:
+        return
+    if value not in options:
+        raise ValueError(f"{question['id']} 只能选择本题的一项：{'、'.join(options)}")
 
 
 def image_index():
@@ -155,6 +178,8 @@ def main():
         baseline(args,questions)
     elif args.action=="check":
         answers=parse_answers(args.answers,questions)
+        for key, row in answers.items():
+            check_answer(questions[key], row["answer"])
         print(dump({"questions":len(questions),"rows":len(answers),
                     "abstained":sum(a["answer"] is None for a in answers.values()),
                     "missing":len(questions)-len(answers)}))
